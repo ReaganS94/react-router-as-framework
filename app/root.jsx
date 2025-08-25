@@ -44,6 +44,10 @@ export default function App() {
   return <Outlet />;
 }
 
+export function HydrateFallback() {
+  return <p>Loading application...</p>;
+}
+
 export function ErrorBoundary({ error }) {
   let message = "Oops!";
   let details = "An unexpected error occurred.";
